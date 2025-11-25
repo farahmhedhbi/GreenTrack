@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FDF8"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- En-tête Admin -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="32dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="👑 Admin GreenTrack"
+                android:textSize="24sp"
+                android:textColor="#1B5E20"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛠️"
+                android:textSize="20sp" />
+
+        </LinearLayout>
+        <!-- Gestion du Contenu -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🛠️ Gestion du Contenu"
+            android:textSize="18sp"
+            android:textColor="#1B5E20"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Bouton Catégories -->
+        <Button
+            android:id="@+id/buttonManageCategories"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="📁 Gérer les Catégories"
+            android:textSize="16sp"
+            android:background="#1B5E20"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Bouton Défis -->
+        <Button
+            android:id="@+id/buttonManageDefis"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🏆 Gérer les Défis"
+            android:textSize="16sp"
+            android:background="#1565C0"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Bouton Utilisateurs -->
+        <Button
+            android:id="@+id/buttonViewUsers"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="👥 Voir les Utilisateurs"
+            android:textSize="16sp"
+            android:background="#7B1FA2"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Bouton Actions -->
+        <Button
+            android:id="@+id/buttonViewActions"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="📈 Voir les Actions"
+            android:textSize="16sp"
+            android:background="#E65100"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Déconnexion -->
+        <Button
+            android:id="@+id/buttonLogout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🚪 Déconnexion Admin"
+            android:textSize="16sp"
+            android:background="#424242"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>

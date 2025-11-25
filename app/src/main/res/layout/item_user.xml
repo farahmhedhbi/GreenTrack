@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    app:cardUseCompatPadding="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@android:color/white">
+
+        <!-- Nom et prénom -->
+        <TextView
+            android:id="@+id/textNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nom Prénom"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Email -->
+        <TextView
+            android:id="@+id/textEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="email@example.com"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Score -->
+        <TextView
+            android:id="@+id/textScore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Score: 0 points"
+            android:textSize="14sp"
+            android:textColor="#2E7D32"
+            android:layout_marginBottom="2dp" />
+
+        <!-- Niveau -->
+        <TextView
+            android:id="@+id/textNiveau"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Niveau: 1"
+            android:textSize="14sp"
+            android:textColor="#2E7D32"
+            android:layout_marginBottom="2dp" />
+
+        <!-- CO2 économisé -->
+        <TextView
+            android:id="@+id/textCo2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CO2 économisé: 0.0 kg"
+            android:textSize="14sp"
+            android:textColor="#FF9800"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

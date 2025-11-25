@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="types_actions">
+        <item>Vélo</item>
+        <item>Transport en commun</item>
+        <item>Covoiturage</item>
+        <item>Marche</item>
+        <item>Repas végétarien</item>
+        <item>Produits locaux</item>
+        <item>Compostage</item>
+        <item>Recyclage</item>
+        <item>Réduction déchets</item>
+        <item>Économie d\'électricité</item>
+        <item>Économie d\'eau</item>
+    </string-array>
+</resources>

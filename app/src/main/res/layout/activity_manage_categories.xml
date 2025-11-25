@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FDF8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📁 Gestion des Catégories"
+            android:textSize="24sp"
+            android:textColor="#1B5E20"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Formulaire d'ajout -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="➕ Ajouter une catégorie"
+            android:textSize="18sp"
+            android:textColor="#1B5E20"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/editTextNom"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Nom de la catégorie"
+            android:background="@drawable/edittext_background"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/editTextPoidsCo2"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Poids CO2 (kg/unité)"
+            android:inputType="numberDecimal"
+            android:background="@drawable/edittext_background"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/editTextPoints"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Points par unité"
+            android:inputType="number"
+            android:background="@drawable/edittext_background"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/buttonAjouter"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="➕ Ajouter la Catégorie"
+            android:textSize="16sp"
+            android:background="#1B5E20"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Liste des catégories -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📋 Liste des Catégories"
+            android:textSize="18sp"
+            android:textColor="#1B5E20"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <LinearLayout
+            android:id="@+id/layoutCategories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</ScrollView>
