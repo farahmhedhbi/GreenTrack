@@ -5,23 +5,143 @@
     android:orientation="vertical"
     android:background="#E8F5E8">
 
-    <!-- En-tête -->
-    <TextView
+    <!-- En-tête avec bouton retour -->
+    <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="🎯 Défis Écologiques"
-        android:textSize="24sp"
-        android:textColor="#2E7D32"
-        android:textStyle="bold"
-        android:gravity="center"
-        android:padding="24dp"
         android:background="#FFFFFF"
-        android:elevation="4dp" />
+        android:elevation="4dp"
+        android:padding="16dp">
 
-    <!-- Liste des défis -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎯 Défis Écologiques"
+            android:textSize="22sp"
+            android:textColor="#2E7D32"
+            android:textStyle="bold"
+            android:layout_centerInParent="true" />
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="←"
+            android:textSize="24sp"
+            android:textColor="#2E7D32"
+            android:padding="8dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true" />
+
+    </RelativeLayout>
+
+    <!-- Barre de progression globale -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#4CAF50"
+        android:paddingVertical="12dp"
+        android:paddingHorizontal="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mes défis en cours: "
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textDefisEnCours"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="0"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Défis complétés: "
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textDefisCompletes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Onglets (Optionnel pour filtrer) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/btnTousDefis"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Tous"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:padding="8dp"
+            android:layout_margin="4dp" />
+
+        <Button
+            android:id="@+id/btnDefisEnCours"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="En cours"
+            android:backgroundTint="#FF9800"
+            android:textColor="#FFFFFF"
+            android:padding="8dp"
+            android:layout_margin="4dp" />
+
+        <Button
+            android:id="@+id/btnDefisCompletes"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Complétés"
+            android:backgroundTint="#2196F3"
+            android:textColor="#FFFFFF"
+            android:padding="8dp"
+            android:layout_margin="4dp" />
+
+    </LinearLayout>
+
+    <!-- Message lorsque pas de défis -->
+    <TextView
+        android:id="@+id/textEmptyMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aucun défi disponible pour le moment"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:padding="32dp"
+        android:visibility="gone" />
+
+    <!-- Liste des défis avec ScrollView -->
     <ScrollView
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
         android:padding="16dp">
 
         <LinearLayout
@@ -31,5 +151,16 @@
             android:orientation="vertical" />
 
     </ScrollView>
+
+    <!-- Pied de page informatif -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💡 Les défis vous aident à gagner des points et à réduire votre empreinte carbone !"
+        android:textSize="12sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:padding="12dp"
+        android:background="#F1F8E9" />
 
 </LinearLayout>

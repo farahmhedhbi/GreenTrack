@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E8F5E8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Carte du défi -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="24dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:id="@+id/textTitre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Titre du défi"
+                android:textSize="24sp"
+                android:textColor="#2E7D32"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Description"
+                android:textSize="16sp"
+                android:textColor="#666666"
+                android:paddingTop="16dp" />
+
+            <TextView
+                android:id="@+id/textProgression"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Progression: 0/0"
+                android:textSize="16sp"
+                android:textColor="#FF9800"
+                android:paddingTop="16dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textRecompense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Récompense: 0 points"
+                android:textSize="16sp"
+                android:textColor="#4CAF50"
+                android:paddingTop="8dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textStatut"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Statut"
+                android:textSize="18sp"
+                android:paddingTop="16dp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Conseils pour compléter le défi -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💡 Conseils pour progresser:"
+            android:textSize="18sp"
+            android:textColor="#2E7D32"
+            android:textStyle="bold"
+            android:paddingTop="32dp"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:id="@+id/textConseils"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:lineSpacingExtra="4dp" />
+
+    </LinearLayout>
+
+</ScrollView>

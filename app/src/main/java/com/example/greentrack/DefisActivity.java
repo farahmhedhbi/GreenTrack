@@ -2,6 +2,7 @@ package com.example.greentrack;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -53,6 +54,9 @@ public class DefisActivity extends AppCompatActivity {
         card.setBackground(ContextCompat.getDrawable(this, R.drawable.card_background));
         card.setPadding(32, 24, 32, 24);
 
+        // Ajouter un ID à la carte pour référence
+        card.setId(View.generateViewId());
+
         LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT,
                 LinearLayout.LayoutParams.WRAP_CONTENT
@@ -96,8 +100,10 @@ public class DefisActivity extends AppCompatActivity {
         card.addView(textRecompense);
 
         // Statut
-
         TextView textStatut = new TextView(this);
+        textStatut.setTextSize(14);
+        textStatut.setPadding(0, 8, 0, 0);
+
         if (alreadyParticipating) {
             boolean estComplete = dbHelper.estDefiComplete(currentUserId, defi.getDefiId());
             int objectif = dbHelper.getObjectifDefi(defi.getDefiId());
@@ -111,7 +117,24 @@ public class DefisActivity extends AppCompatActivity {
             }
         } else {
             textStatut.setText("📌 Cliquez pour rejoindre le défi");
-            textStatut.setTextColor(0xFFFF9800);
+            textStatut.setTextColor(0xFF2196F3);
+            textStatut.setTypeface(null, android.graphics.Typeface.BOLD);
+        }
+        card.addView(textStatut);
+
+        // Ajouter le clic sur la carte
+        if (!alreadyParticipating) {
+            card.setClickable(true);
+            card.setOnClickListener(v -> rejoindreDefi(defi));
+            card.setBackground(ContextCompat.getDrawable(this, R.drawable.card_clickable));
+        } else {
+            // Si déjà participant, montrer les détails
+            card.setOnClickListener(v -> {
+                Intent intent = new Intent(DefisActivity.this, DefiDetailActivity.class);
+                intent.putExtra("USER_ID", currentUserId);
+                intent.putExtra("DEFI_ID", defi.getDefiId());
+                startActivity(intent);
+            });
         }
 
         layoutDefis.addView(card);
